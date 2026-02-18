@@ -10,4 +10,6 @@ A continuación se listan las actas realizadas a lo largo del proyecto, con deta
 
 ## 💭 Decisiones arquitectónicas
 
+- [Decisión BBDD - 18/02/2026](https://github.com/Arquisoft/yovi_es3a/wiki/BBDD)
+
 A medida que se tomen decisiones que afecten al desarrollo del proyecto se detallarán aquí en profundidad.
