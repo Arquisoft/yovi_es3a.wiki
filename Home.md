@@ -13,6 +13,6 @@ A continuación se listan las actas realizadas a lo largo del proyecto, con deta
 ## 💭 Decisiones arquitectónicas
 
 - [PL3.5 - 18/02/2026](https://github.com/Arquisoft/yovi_es3a/wiki/BBDD) Decisión de la BBDD
-- [PL4.5 - 23/02/2026](https://github.com/Arquisoft/yovi_es3a/wiki/Ranking-programable)
+- [PL4.5 - 23/02/2026](https://github.com/Arquisoft/yovi_es3a/wiki/Ranking-programable) Dos vistas de ranking
 
 A medida que se tomen decisiones que afecten al desarrollo del proyecto se detallarán aquí en profundidad.
