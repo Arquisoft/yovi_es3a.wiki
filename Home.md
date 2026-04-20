@@ -15,6 +15,7 @@ A continuación se listan las actas realizadas a lo largo del proyecto, con deta
 - [PL8 ‐ 03/23/2026](https://github.com/Arquisoft/yovi_es3a/wiki/PL8-‐-03-23-2026)
 - [PL9 ‐ 04/06/2026](https://github.com/Arquisoft/yovi_es3a/wiki/PL9-‐-04-06-2026)
 - [PL10 ‐ 04/13/2026](https://github.com/Arquisoft/yovi_es3a/wiki/PL10-‐-04-13-2026)
+- [PL11 ‐ 04/20/2026](https://github.com/Arquisoft/yovi_es3a/wiki/PL11-‐-04-20-2026)
 
 ## 💭 Decisiones arquitectónicas
 
